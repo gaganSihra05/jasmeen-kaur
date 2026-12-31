@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional portfolio of Jasmeen Kaur, Computer Operator.">
+  <title>Jasmeen Kaur | Computer Operator</title>
+  <style>
+    :root {
+      --navy: #17324d;
+      --blue: #245b83;
+      --ink: #253443;
+      --muted: #657586;
+      --paper: #ffffff;
+      --bg: #f3f6f9;
+      --line: #e1e8ef;
+      --accent: #dceaf5;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif; line-height: 1.65;
+    }
+    a { color: inherit; }
+    .topbar {
+      background: var(--paper); border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; z-index: 5;
+    }
+    .nav {
+      max-width: 1050px; margin: auto; padding: 15px 24px;
+      display: flex; justify-content: space-between; align-items: center; gap: 20px;
+    }
+    .brand { color: var(--navy); font-weight: 700; letter-spacing: .2px; }
+    .navlinks { display: flex; gap: 22px; flex-wrap: wrap; }
+    .navlinks a { text-decoration: none; color: var(--muted); font-size: 14px; }
+    .navlinks a:hover { color: var(--blue); }
+    .hero {
+      background: linear-gradient(120deg, #17324d, #285f86);
+      color: white; padding: 82px 24px 76px;
+    }
+    .hero-inner { max-width: 1000px; margin: auto; }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 2px; font-size: 12px;
+      color: #c9dfef; font-weight: 700;
+    }
+    h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1.08; margin: 12px 0; }
+    .hero p { max-width: 620px; color: #e3edf5; font-size: 18px; margin: 16px 0 28px; }
+    .button {
+      display: inline-block; background: white; color: var(--navy);
+      padding: 11px 19px; border-radius: 6px; text-decoration: none;
+      font-weight: 700; font-size: 14px;
+    }
+    main { max-width: 1000px; margin: auto; padding: 42px 24px 70px; }
+    section { margin: 0 0 28px; }
+    .panel {
+      background: var(--paper); border: 1px solid var(--line);
+      border-radius: 12px; padding: 28px 30px;
+      box-shadow: 0 5px 18px rgba(28, 52, 75, .035);
+    }
+    h2 { color: var(--navy); margin: 0 0 14px; font-size: 23px; }
+    .intro { color: var(--muted); max-width: 760px; margin: 0; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .skill-list { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 18px 0 0; list-style: none; }
+    .skill-list li {
+      background: #edf4f9; border: 1px solid #dce8f1; color: #244d6b;
+      border-radius: 20px; padding: 7px 13px; font-size: 14px;
+    }
+    .item-title { font-weight: 700; color: var(--ink); margin-bottom: 3px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .contact-card { background: #f7f9fb; padding: 15px; border-radius: 8px; border: 1px solid var(--line); }
+    .contact-card strong { display: block; color: var(--navy); font-size: 13px; margin-bottom: 4px; }
+    .contact-card a { overflow-wrap: anywhere; text-decoration: none; }
+    footer { text-align: center; padding: 24px; color: var(--muted); font-size: 13px; }
+    @media (max-width: 680px) {
+      .nav { align-items: flex-start; flex-direction: column; }
+      .navlinks { gap: 14px; }
+      .hero { padding: 60px 22px; }
+      main { padding: 28px 16px 50px; }
+      .panel { padding: 23px 20px; }
+      .grid, .contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <div class="brand">JASMEEN KAUR</div>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="eyebrow">Professional Portfolio</div>
+      <h1>Jasmeen Kaur</h1>
+      <p>Computer Operator | Data Entry | MS Office</p>
+      <p>I am seeking an opportunity as a Computer Operator where I can apply my COPA training, computer knowledge, typing ability and office software skills.</p>
+      <a class="button" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="panel">
+      <h2>About Me</h2>
+      <p class="intro">I am Jasmeen Kaur from Jagraon, Punjab. I have computer-related skills in data entry, MS Word, MS Excel and MS PowerPoint, along with Hindi and English typing. I am interested in a Computer Operator role where I can contribute through accurate data handling and everyday office support.</p>
+    </section>
+
+    <div class="grid">
+      <section id="education" class="panel">
+        <h2>Education</h2>
+        <div class="item-title">Bachelor of Arts (B.A.)</div>
+        <div class="meta">LRDAV College · 2023–2026 · Listed as complete in resume</div>
+        <div style="height:16px"></div>
+        <div class="item-title">COPA</div>
+        <div class="meta">Computer Operator and Programming Assistant</div>
+        <div style="height:16px"></div>
+        <div class="item-title">Government Girls Senior Secondary School</div>
+      </section>
+
+      <section id="experience" class="panel">
+        <h2>Work Experience</h2>
+        <div class="item-title">Computer Operator</div>
+        <div class="meta">Ludhiana, Punjab · 2025–2026</div>
+        <p>Work areas listed in my resume:</p>
+        <ul>
+          <li>Data entry</li>
+          <li>MS Word and Excel work</li>
+          <li>MS PowerPoint</li>
+        </ul>
+      </section>
+    </div>
+
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <p class="intro">Computer and office skills I can bring to a workplace.</p>
+      <ul class="skill-list">
+        <li>Hindi Typing</li>
+        <li>English Typing</li>
+        <li>MS Word</li>
+        <li>MS Excel</li>
+        <li>MS PowerPoint</li>
+        <li>Data Entry</li>
+        <li>Internet</li>
+        <li>Email</li>
+        <li>Printing</li>
+        <li>Scanning</li>
+        <li>Photocopying</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <strong>Phone</strong>
+          <a href="tel:8566930007">8566930007</a>
+        </div>
+        <div class="contact-card">
+          <strong>Email</strong>
+          <a href="mailto:Kaurjasmeen18777@gmail.com">Kaurjasmeen18777@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <strong>Location</strong>
+          Jagraon, Punjab, India
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Jasmeen Kaur · Professional Portfolio</footer>
+</body>
+</html>
